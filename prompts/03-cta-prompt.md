@@ -31,4 +31,4 @@ Fuel is a walk-in local fresh juice shop located at `188, Big Bazaar St, Valayap
 
 ### Expected Output
 1. Documented CTA set and usage rules in `generated-content/cta-copy.md`.
-2. Clean integration into `website/index.html`, `website/menu.html`, and `website/about.html`.
+2. Clean integration into `docs/index.html`, `docs/menu.html`, and `docs/about.html`.

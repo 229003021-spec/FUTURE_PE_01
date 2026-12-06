@@ -34,7 +34,7 @@ FUTURE_PE_01/
 │   ├── services-and-menu.md           # Full categorized menu with verified pricing
 │   ├── cta-copy.md                    # Action-oriented CTAs & microcopy
 │   └── tone-adaptation.md             # Hero vs. About page tone comparison & copy
-├── website/                           # Responsive website built from the prompts
+├── docs/                              # Responsive website built from the prompts (GitHub Pages root)
 │   ├── index.html                     # Homepage (Prompt 01 + Prompt 03)
 │   ├── menu.html                      # Interactive Menu page (Prompt 02)
 │   ├── about.html                     # Brand Story page (Prompt 04)
@@ -55,10 +55,10 @@ FUTURE_PE_01/
 
 | Stage | Prompt File | Generated Output | Website Implementation |
 |---|---|---|---|
-| **1. Homepage Architecture** | [`prompts/01-homepage-prompt.md`](prompts/01-homepage-prompt.md) | [`generated-content/homepage-copy.md`](generated-content/homepage-copy.md) | [`website/index.html`](website/index.html), [`website/css/style.css`](website/css/style.css) |
-| **2. Services & Menu** | [`prompts/02-services-menu-prompt.md`](prompts/02-services-menu-prompt.md) | [`generated-content/services-and-menu.md`](generated-content/services-and-menu.md) | [`website/menu.html`](website/menu.html) |
+| **1. Homepage Architecture** | [`prompts/01-homepage-prompt.md`](prompts/01-homepage-prompt.md) | [`generated-content/homepage-copy.md`](generated-content/homepage-copy.md) | [`docs/index.html`](docs/index.html), [`docs/css/style.css`](docs/css/style.css) |
+| **2. Services & Menu** | [`prompts/02-services-menu-prompt.md`](prompts/02-services-menu-prompt.md) | [`generated-content/services-and-menu.md`](generated-content/services-and-menu.md) | [`docs/menu.html`](docs/menu.html) |
 | **3. Calls-to-Action** | [`prompts/03-cta-prompt.md`](prompts/03-cta-prompt.md) | [`generated-content/cta-copy.md`](generated-content/cta-copy.md) | Hero CTAs, Maps link & clickable `tel:` link |
-| **4. Tone Adaptation** | [`prompts/04-tone-adaptation-prompt.md`](prompts/04-tone-adaptation-prompt.md) | [`generated-content/tone-adaptation.md`](generated-content/tone-adaptation.md) | [`website/about.html`](website/about.html) |
+| **4. Tone Adaptation** | [`prompts/04-tone-adaptation-prompt.md`](prompts/04-tone-adaptation-prompt.md) | [`generated-content/tone-adaptation.md`](generated-content/tone-adaptation.md) | [`docs/about.html`](docs/about.html) |
 
 ---
 
@@ -74,10 +74,10 @@ FUTURE_PE_01/
 
 ## Preview Locally
 
-Open [`website/index.html`](website/index.html) directly in a browser, or serve the `website/` folder with any static server:
+Open [`docs/index.html`](docs/index.html) directly in a browser, or serve the `docs/` folder with any static server:
 
 ```bash
-python -m http.server 8080 --directory website
+python -m http.server 8080 --directory docs
 ```
 
 Then visit `http://localhost:8080`.

@@ -14,7 +14,7 @@
 
 ---
 
-## Tone B Output – About Page Copy (`website/about.html`)
+## Tone B Output – About Page Copy (`docs/about.html`)
 
 ### Headline
 **About Fuel – Natural Fresh Juice**

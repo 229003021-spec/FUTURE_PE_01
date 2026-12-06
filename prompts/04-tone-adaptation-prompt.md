@@ -37,4 +37,4 @@ Kumbakonam's Big Bazaar Street is a bustling heart of daily life. Fuel serves na
 
 ### Expected Output
 1. Side-by-side tone adaptation guide and generated copy in `generated-content/tone-adaptation.md` and `generated-content/homepage-copy.md`.
-2. Clean, responsive **About** page (`website/about.html`) sharing the unified fruit-themed design, animated background, fruit-shaped menu button, and bottom Location & Contact section.
+2. Clean, responsive **About** page (`docs/about.html`) sharing the unified fruit-themed design, animated background, fruit-shaped menu button, and bottom Location & Contact section.

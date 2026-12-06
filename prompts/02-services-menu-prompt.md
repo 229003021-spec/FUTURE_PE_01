@@ -38,4 +38,4 @@ Visitors clicking **Menu** from the homepage want to quickly browse Fuel's real 
 
 ### Expected Output
 1. Structured Markdown menu copy saved to `generated-content/services-and-menu.md`.
-2. Clean, interactive Menu page (`website/menu.html`) with category filter pills for effortless browsing across desktop and mobile.
+2. Clean, interactive Menu page (`docs/menu.html`) with category filter pills for effortless browsing across desktop and mobile.
